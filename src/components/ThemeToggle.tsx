@@ -24,7 +24,7 @@ export const ThemeToggle: React.FC = () => {
     <ToggleButton
       prefixIcon={icon}
       onClick={() => setTheme(nextTheme)}
-      aria-label={`Switch to ${nextTheme} mode`}
+      aria-label={`Mudar para modo ${nextTheme === "dark" ? "escuro" : "claro"}`}
     />
   );
 };
